@@ -1,0 +1,42 @@
+name: gastos
+description: "Mi proyecto para mi familia"
+publish_to: "none"
+version: 1.0.0
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # --- Firebase ---
+  firebase_core: ^4.3.0
+  cloud_firestore: ^6.1.1
+  fl_chart: ^0.66.2
+
+  # Formateo de fechas
+  intl: ^0.20.2
+
+  # Iconos
+  cupertino_icons: ^1.0.6
+  font_awesome_flutter: ^10.12.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.13.1
+
+# ESTA SECCIÓN DEBE IR FUERA DE LA SECCIÓN 'flutter:'
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/app_icon.png"
+  adaptive_icon_background: "#0D1217"
+  adaptive_icon_foreground: "assets/images/app_icon.png"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
